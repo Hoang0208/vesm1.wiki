@@ -1,1 +1,0 @@
-![](/Users/davidhoang/Downloads/IMG_3254.HEIC)
