@@ -1,2 +1,1 @@
-![](/Users/davidhoang/Downloads/IMG_3251.HEIC)
-![](/Users/davidhoang/Downloads/IMG_3253.HEIC)
+https://github.com/Hoang0208/vesm1/blob/main/IMG_3251.HEIC
